@@ -51,6 +51,10 @@ img{
   max-width: 100%;
 }
 
+.link{
+  text-align: right;
+}
+
 p{
 font-size: 16px;
 font-weight: normal;
